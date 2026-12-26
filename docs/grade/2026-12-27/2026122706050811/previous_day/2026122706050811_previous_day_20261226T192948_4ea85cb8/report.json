@@ -1,0 +1,14 @@
+{
+  "report_id": "2026122706050811_previous_day_20261226T192948_4ea85cb8",
+  "race_id": "2026122706050811",
+  "race_date": "2026-12-27",
+  "race_name": "有馬記念",
+  "venue_name": "中山",
+  "race_number": 11,
+  "stage": "previous_day",
+  "stage_label": "前日版",
+  "snapshot_id": "251a142c745f48d29341e87714ed0bfe",
+  "as_of": "2026-12-26T19:29:12.656747+09:00",
+  "generated_at": "2026-12-26T19:29:48+09:00",
+  "sha256": "6b071511edc8dc98f82b622a7e26559881e9e6255f0abe565330a6c8050674a6"
+}
